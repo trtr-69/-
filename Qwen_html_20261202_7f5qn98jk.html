@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Текст 3 - Русский язык для журналистов</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            padding: 30px;
+            text-align: center;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .text-section {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .text-section h2 {
+            color: #d63384;
+            font-size: 2em;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .text-content {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #333;
+        }
+
+        .text-content p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .b1-word {
+            text-decoration: underline;
+            text-decoration-color: #ff006e;
+            text-decoration-thickness: 3px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            font-weight: 600;
+        }
+
+        .b1-word:hover {
+            background-color: #ff006e;
+            color: white;
+            padding: 2px 5px;
+            border-radius: 5px;
+        }
+
+        .tooltip {
+            position: absolute;
+            background: #ff006e;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 0.9em;
+            white-space: nowrap;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            bottom: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            margin-bottom: 10px;
+        }
+
+        .tooltip::after {
+            content: '';
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            margin-left: -5px;
+            border-width: 5px;
+            border-style: solid;
+            border-color: #ff006e transparent transparent transparent;
+        }
+
+        .b1-word:hover .tooltip {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .exercises-section {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .exercises-section h2 {
+            color: #0891b2;
+            font-size: 2em;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .exercise {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            border-left: 5px solid #0891b2;
+        }
+
+        .exercise h3 {
+            color: #0891b2;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .exercise p {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        .exercise-item {
+            margin-bottom: 15px;
+            padding: 10px;
+            background: #f0f9ff;
+            border-radius: 8px;
+        }
+
+        .exercise-item strong {
+            color: #0891b2;
+        }
+
+        .legend {
+            background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .legend p {
+            font-size: 1.1em;
+            color: #d63031;
+            font-weight: bold;
+        }
+
+        .legend span {
+            text-decoration: underline;
+            text-decoration-color: #ff006e;
+            text-decoration-thickness: 3px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Текст 3</h1>
+            <p>Современные средства массовой коммуникации. Из истории журналистики</p>
+        </div>
+
+        <div class="content">
+            <div class="legend">
+                <p>📚 Слова уровня В1 (первого сертификационного) подчёркнуты. Наведите курсор для перевода!</p>
+            </div>
+
+            <div class="text-section">
+                <h2>Текст 3</h2>
+                <div class="text-content">
+                    <p><span class="b1-word">Люди<span class="tooltip">people</span></span> <span class="b1-word">обменивались<span class="tooltip">exchanged</span></span> <span class="b1-word">информацией<span class="tooltip">information</span></span> уже в <span class="b1-word">глубокой<span class="tooltip">deep</span></span> <span class="b1-word">древности<span class="tooltip">antiquity</span></span>. <span class="b1-word">Обмен<span class="tooltip">exchange</span></span> <span class="b1-word">информацией<span class="tooltip">information</span></span>, <span class="b1-word">общение<span class="tooltip">communication</span></span> <span class="b1-word">сформировали<span class="tooltip">formed</span></span> <span class="b1-word">человеческое<span class="tooltip">human</span></span> <span class="b1-word">общество<span class="tooltip">society</span></span>, <span class="b1-word">превратили<span class="tooltip">transformed</span></span> <span class="b1-word">человеческое<span class="tooltip">human</span></span> <span class="b1-word">сообщество<span class="tooltip">community</span></span> в <span class="b1-word">социальную<span class="tooltip">social</span></span> <span class="b1-word">систему<span class="tooltip">system</span></span>.</p>
+
+                    <p><span class="b1-word">Различные<span class="tooltip">various</span></span> <span class="b1-word">способы<span class="tooltip">methods</span></span> <span class="b1-word">передачи<span class="tooltip">transmission</span></span> <span class="b1-word">актуальной<span class="tooltip">actual</span></span>, <span class="b1-word">общественно<span class="tooltip">socially</span></span> <span class="b1-word">значимой<span class="tooltip">significant</span></span> <span class="b1-word">информации<span class="tooltip">information</span></span>, <span class="b1-word">использовавшиеся<span class="tooltip">used</span></span> в <span class="b1-word">древние<span class="tooltip">ancient</span></span> <span class="b1-word">времена<span class="tooltip">times</span></span>, <span class="b1-word">можно<span class="tooltip">can</span></span> <span class="b1-word">считать<span class="tooltip">consider</span></span> пражурналистскими <span class="b1-word">явлениями<span class="tooltip">phenomena</span></span>.</p>
+
+                    <p><span class="b1-word">Когда<span class="tooltip">when</span></span> <span class="b1-word">древние<span class="tooltip">ancient</span></span> <span class="b1-word">люди<span class="tooltip">people</span></span> <span class="b1-word">звуками<span class="tooltip">sounds</span></span> тамтамов или <span class="b1-word">пламенем<span class="tooltip">flame</span></span> <span class="b1-word">костров<span class="tooltip">bonfires</span></span> <span class="b1-word">сообщали<span class="tooltip">reported</span></span> на <span class="b1-word">значительные<span class="tooltip">significant</span></span> <span class="b1-word">расстояния<span class="tooltip">distances</span></span> <span class="b1-word">актуальные<span class="tooltip">actual</span></span>, <span class="b1-word">важные<span class="tooltip">important</span></span> для <span class="b1-word">племени<span class="tooltip">tribe</span></span> <span class="b1-word">сведения<span class="tooltip">information</span></span>, <span class="b1-word">разве<span class="tooltip">isn't it</span></span> это <span class="b1-word">был<span class="tooltip">was</span></span> не коммуникативный <span class="b1-word">акт<span class="tooltip">act</span></span>?</p>
+
+                    <p><span class="b1-word">Информация<span class="tooltip">information</span></span> в <span class="b1-word">этих<span class="tooltip">these</span></span> <span class="b1-word">случаях<span class="tooltip">cases</span></span> <span class="b1-word">передавалась<span class="tooltip">was transmitted</span></span> <span class="b1-word">условными<span class="tooltip">conditional</span></span> <span class="b1-word">сигналами<span class="tooltip">signals</span></span>. <span class="b1-word">Так<span class="tooltip">thus</span></span> <span class="b1-word">возникла<span class="tooltip">arose</span></span> <span class="b1-word">простейшая<span class="tooltip">simplest</span></span> знаковая <span class="b1-word">система<span class="tooltip">system</span></span>. Но <span class="b1-word">всегда<span class="tooltip">always</span></span> <span class="b1-word">важнейшим<span class="tooltip">most important</span></span> <span class="b1-word">носителем<span class="tooltip">carrier</span></span> <span class="b1-word">информации<span class="tooltip">information</span></span> <span class="b1-word">была<span class="tooltip">was</span></span> и <span class="b1-word">есть<span class="tooltip">is</span></span> <span class="b1-word">человеческая<span class="tooltip">human</span></span> <span class="b1-word">речь<span class="tooltip">speech</span></span>. <span class="b1-word">Поэтому<span class="tooltip">therefore</span></span> к пражурналистским <span class="b1-word">явлениям<span class="tooltip">phenomena</span></span> мы <span class="b1-word">относим<span class="tooltip">attribute</span></span> <span class="b1-word">ораторское<span class="tooltip">oratorical</span></span> <span class="b1-word">искусство<span class="tooltip">art</span></span>, <span class="b1-word">возникшее<span class="tooltip">arisen</span></span> и <span class="b1-word">достигшее<span class="tooltip">achieved</span></span> <span class="b1-word">совершенства<span class="tooltip">perfection</span></span> в <span class="b1-word">Древней<span class="tooltip">Ancient</span></span> Греции и Римской <span class="b1-word">империи<span class="tooltip">empire</span></span>.</p>
+
+                    <p><span class="b1-word">Блестящие<span class="tooltip">brilliant</span></span> <span class="b1-word">политические<span class="tooltip">political</span></span> <span class="b1-word">ораторы<span class="tooltip">orators</span></span> <span class="b1-word">знали<span class="tooltip">knew</span></span> кому (<span class="b1-word">аудитория<span class="tooltip">audience</span></span> <span class="b1-word">была<span class="tooltip">was</span></span> <span class="b1-word">массовая<span class="tooltip">mass</span></span> по <span class="b1-word">масштабам<span class="tooltip">scale</span></span> <span class="b1-word">того<span class="tooltip">that</span></span> <span class="b1-word">времени<span class="tooltip">time</span></span>), что (<span class="b1-word">общественно<span class="tooltip">socially</span></span> <span class="b1-word">значимая<span class="tooltip">significant</span></span> <span class="b1-word">информация<span class="tooltip">information</span></span>) <span class="b1-word">сказать<span class="tooltip">say</span></span>. <span class="b1-word">Словом<span class="tooltip">in short</span></span>, мы <span class="b1-word">видим<span class="tooltip">see</span></span> <span class="b1-word">здесь<span class="tooltip">here</span></span> <span class="b1-word">все<span class="tooltip">all</span></span> <span class="b1-word">компоненты<span class="tooltip">components</span></span> <span class="b1-word">стандартного<span class="tooltip">standard</span></span> коммуникативного <span class="b1-word">акта<span class="tooltip">act</span></span>, <span class="b1-word">лежащего<span class="tooltip">lying</span></span> в <span class="b1-word">основе<span class="tooltip">basis</span></span> <span class="b1-word">журналистской<span class="tooltip">journalistic</span></span> <span class="b1-word">деятельности<span class="tooltip">activity</span></span>.</p>
+
+                    <p><span class="b1-word">Однако<span class="tooltip">however</span></span> <span class="b1-word">устная<span class="tooltip">oral</span></span> <span class="b1-word">речь<span class="tooltip">speech</span></span>, <span class="b1-word">достаточно<span class="tooltip">sufficiently</span></span> <span class="b1-word">успешно<span class="tooltip">successfully</span></span> <span class="b1-word">выполняющая<span class="tooltip">performing</span></span> <span class="b1-word">свои<span class="tooltip">its</span></span> <span class="b1-word">задачи<span class="tooltip">tasks</span></span> в <span class="b1-word">процессе<span class="tooltip">process</span></span> <span class="b1-word">создания<span class="tooltip">creation</span></span> <span class="b1-word">информации<span class="tooltip">information</span></span>, <span class="b1-word">несовершенна<span class="tooltip">imperfect</span></span> при её <span class="b1-word">массовом<span class="tooltip">mass</span></span> <span class="b1-word">распространении<span class="tooltip">distribution</span></span> и <span class="b1-word">особенно<span class="tooltip">especially</span></span> <span class="b1-word">хранении<span class="tooltip">storage</span></span>.</p>
+
+                    <p><span class="b1-word">Человечество<span class="tooltip">humanity</span></span> <span class="b1-word">ищет<span class="tooltip">seeks</span></span> и <span class="b1-word">постоянно<span class="tooltip">constantly</span></span> <span class="b1-word">совершенствует<span class="tooltip">improves</span></span> <span class="b1-word">способы<span class="tooltip">methods</span></span> <span class="b1-word">хранения<span class="tooltip">storage</span></span> <span class="b1-word">информации<span class="tooltip">information</span></span>. <span class="b1-word">Древнейшие<span class="tooltip">most ancient</span></span> <span class="b1-word">образцы<span class="tooltip">samples</span></span> письменности <span class="b1-word">сохранились<span class="tooltip">survived</span></span> на <span class="b1-word">камне<span class="tooltip">stone</span></span>, на <span class="b1-word">различных<span class="tooltip">various</span></span> дощечках.</p>
+
+                    <p><span class="b1-word">Одним<span class="tooltip">one</span></span> из <span class="b1-word">очень<span class="tooltip">very</span></span> <span class="b1-word">важных<span class="tooltip">important</span></span> <span class="b1-word">изобретений<span class="tooltip">inventions</span></span> <span class="b1-word">человечества<span class="tooltip">humanity</span></span>, без которого <span class="b1-word">было<span class="tooltip">was</span></span> бы <span class="b1-word">невозможно<span class="tooltip">impossible</span></span> <span class="b1-word">развитие<span class="tooltip">development</span></span> массово-информационной <span class="b1-word">деятельности<span class="tooltip">activity</span></span>, <span class="b1-word">стало<span class="tooltip">became</span></span> <span class="b1-word">изобретение<span class="tooltip">invention</span></span> <span class="b1-word">бумаги<span class="tooltip">paper</span></span>. <span class="b1-word">Только<span class="tooltip">only</span></span> <span class="b1-word">распространение<span class="tooltip">distribution</span></span> <span class="b1-word">бумаги<span class="tooltip">paper</span></span> и <span class="b1-word">печатный<span class="tooltip">printing</span></span> <span class="b1-word">станок<span class="tooltip">press</span></span> Гутенберга, <span class="b1-word">изобретённый<span class="tooltip">invented</span></span> им в <span class="b1-word">середине<span class="tooltip">middle</span></span> XV <span class="b1-word">века<span class="tooltip">century</span></span>, <span class="b1-word">совершили<span class="tooltip">made</span></span> <span class="b1-word">революцию<span class="tooltip">revolution</span></span> в <span class="b1-word">деле<span class="tooltip">matter</span></span> <span class="b1-word">распространения<span class="tooltip">distribution</span></span> и <span class="b1-word">сохранения<span class="tooltip">preservation</span></span> <span class="b1-word">информации<span class="tooltip">information</span></span>. Это — <span class="b1-word">важнейшие<span class="tooltip">most important</span></span> предпосылки <span class="b1-word">возникновения<span class="tooltip">emergence</span></span> <span class="b1-word">журналистики<span class="tooltip">journalism</span></span>.</p>
+
+                    <p>На рубеже XIX-XX <span class="b1-word">веков<span class="tooltip">centuries</span></span> <span class="b1-word">были<span class="tooltip">were</span></span> <span class="b1-word">сделаны<span class="tooltip">made</span></span> <span class="b1-word">революционные<span class="tooltip">revolutionary</span></span> <span class="b1-word">технические<span class="tooltip">technical</span></span> <span class="b1-word">открытия<span class="tooltip">discoveries</span></span>, заложившие <span class="b1-word">основу<span class="tooltip">basis</span></span> <span class="b1-word">радио<span class="tooltip">radio</span></span> и <span class="b1-word">телевидения<span class="tooltip">television</span></span> — <span class="b1-word">новых<span class="tooltip">new</span></span> <span class="b1-word">средств<span class="tooltip">means</span></span> <span class="b1-word">массовой<span class="tooltip">mass</span></span> <span class="b1-word">информации<span class="tooltip">information</span></span>.</p>
+
+                    <p><span class="b1-word">Безусловно<span class="tooltip">undoubtedly</span></span>, <span class="b1-word">полноценная<span class="tooltip">full-fledged</span></span> <span class="b1-word">жизнь<span class="tooltip">life</span></span> <span class="b1-word">современного<span class="tooltip">modern</span></span> <span class="b1-word">человека<span class="tooltip">person</span></span> <span class="b1-word">невозможна<span class="tooltip">impossible</span></span> без <span class="b1-word">современной<span class="tooltip">modern</span></span> <span class="b1-word">системы<span class="tooltip">system</span></span> <span class="b1-word">средств<span class="tooltip">means</span></span> <span class="b1-word">массовой<span class="tooltip">mass</span></span> <span class="b1-word">информации<span class="tooltip">information</span></span>. <span class="b1-word">Профессиональная<span class="tooltip">professional</span></span> <span class="b1-word">журналистика<span class="tooltip">journalism</span></span> <span class="b1-word">выступает<span class="tooltip">acts</span></span> как <span class="b1-word">эффективное<span class="tooltip">effective</span></span> <span class="b1-word">средство<span class="tooltip">means</span></span> <span class="b1-word">совершенствования<span class="tooltip">improvement</span></span> <span class="b1-word">общественной<span class="tooltip">social</span></span> <span class="b1-word">жизни<span class="tooltip">life</span></span>. Как мы убедились, <span class="b1-word">весь<span class="tooltip">entire</span></span> <span class="b1-word">процесс<span class="tooltip">process</span></span> <span class="b1-word">исторического<span class="tooltip">historical</span></span> <span class="b1-word">развития<span class="tooltip">development</span></span> <span class="b1-word">журналистики<span class="tooltip">journalism</span></span> шёл по <span class="b1-word">пути<span class="tooltip">path</span></span> всё большей модернизации: от папирусов и пергаментных летописей — к <span class="b1-word">изобретению<span class="tooltip">invention</span></span> <span class="b1-word">бумаги<span class="tooltip">paper</span></span> и <span class="b1-word">печатного<span class="tooltip">printing</span></span> <span class="b1-word">станка<span class="tooltip">press</span></span>, от рукописных <span class="b1-word">газет<span class="tooltip">newspapers</span></span> — к <span class="b1-word">современным<span class="tooltip">modern</span></span> многостраничным и многоцветным <span class="b1-word">газетам<span class="tooltip">newspapers</span></span>, от глашатая на <span class="b1-word">площади<span class="tooltip">square</span></span> — к рупору громкоговорителя и радиоприёмникам. <span class="b1-word">Сегодня<span class="tooltip">today</span></span> телекамера <span class="b1-word">способна<span class="tooltip">capable</span></span> <span class="b1-word">прямо<span class="tooltip">directly</span></span> с <span class="b1-word">места<span class="tooltip">place</span></span> <span class="b1-word">события<span class="tooltip">event</span></span> <span class="b1-word">сообщать<span class="tooltip">report</span></span> <span class="b1-word">миллионам<span class="tooltip">millions</span></span> <span class="b1-word">слушателей<span class="tooltip">listeners</span></span> и <span class="b1-word">зрителей<span class="tooltip">viewers</span></span> о том, что <span class="b1-word">происходит<span class="tooltip">happens</span></span> в <span class="b1-word">мире<span class="tooltip">world</span></span>.</p>
+                </div>
+            </div>
+
+            <div class="exercises-section">
+                <h2>Послетекстовые задания</h2>
+
+                <div class="exercise">
+                    <h3>15. Из двух предложений составьте одно, используя союзы и союзные слова потому что, так как, ибо, поэтому, установив причинно-следственные связи между частями предложения.</h3>
+                    
+                    <div class="exercise-item">
+                        <strong>а)</strong> К пражурналистским явлениям мы относим ораторское искусство. Человеческая речь была и есть главным носителем информации.
+                    </div>
+                    
+                    <div class="exercise-item">
+                        <strong>б)</strong> В СМИ быстро развиваются новые технологии. Человек становится не просто читателем, слушателем, зрителем, а настоящим потребителем информации.
+                    </div>
+                    
+                    <div class="exercise-item">
+                        <strong>в)</strong> У человека нет возможности серьёзно задуматься над событиями. Эти события оттесняют новые сообщения о других событиях.
+                    </div>
+                    
+                    <div class="exercise-item">
+                        <strong>г)</strong> Журналистика — одно из важнейших орудий общественного прогресса. Без всестороннего развития журналистики невозможно развитие общества и человеческой цивилизации.
+                    </div>
+                </div>
+
+                <div class="exercise">
+                    <h3>16. Закончите предложения, используя материал текста 3.</h3>
+                    
+                    <div class="exercise-item">
+                        <strong>а)</strong> Человеческое общество стало социальной системой, когда...
+                    </div>
+                    
+                    <div class="exercise-item">
+                        <strong>б)</strong> Пражурналистскими явлениями можно считать...
+                    </div>
+                    
+                    <div class="exercise-item">
+                        <strong>в)</strong> Ораторское искусство относят к пражурналистским явлениям, потому что...
+                    </div>
+                    
+                    <div class="exercise-item">
+                        <strong>г)</strong> Человечество ищет и постоянно совершенствует способы хранения и передачи информации, потому что...
+                    </div>
+                    
+                    <div class="exercise-item">
+                        <strong>д)</strong> Распространение бумаги и изобретение печатного станка совершили революцию в деле распространения и сохранения информации, потому что...
+                    </div>
+                    
+                    <div class="exercise-item">
+                        <strong>е)</strong> Полноценная жизнь современного человека невозможна без современной системы СМИ, потому что...
+                    </div>
+                </div>
+
+                <div class="exercise">
+                    <h3>17. Ответьте на вопросы.</h3>
+                    
+                    <div class="exercise-item">
+                        <strong>а)</strong> Какие способы передачи актуальной, общественно значимой для племени информации использовали в древние времена?
+                    </div>
+                    
+                    <div class="exercise-item">
+                        <strong>б)</strong> Каково значение общения, обмена информацией для формирования человеческого общества?
+                    </div>
+                    
+                    <div class="exercise-item">
+                        <strong>в)</strong> Каково значение изобретения бумаги и печатного станка для развития журналистики?
+                    </div>
+                    
+                    <div class="exercise-item">
+                        <strong>г)</strong> Какие открытия были сделаны на рубеже XIX-XX веков?
+                    </div>
+                    
+                    <div class="exercise-item">
+                        <strong>д)</strong> Какой путь прошла журналистика?
+                    </div>
+                    
+                    <div class="exercise-item">
+                        <strong>е)</strong> Какова роль журналистики в современной жизни?
+                    </div>
+                </div>
+
+                <div class="exercise">
+                    <h3>18. Прочитайте текст 3 ещё раз:</h3>
+                    <p><strong>а)</strong> разделите текст на смысловые части;</p>
+                    <p><strong>б)</strong> укажите в них предложения, содержащие главную информацию;</p>
+                    <p><strong>в)</strong> найдите в каждом предложении субъект (S) и предикат (P);</p>
+                    <p><strong>г)</strong> сформулируйте вопросы к этим предложениям;</p>
+                    <p><strong>д)</strong> составьте номинативный план, используя свои вопросы (свой вопросный план).</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
